@@ -1,0 +1,27 @@
+<svg width="1920" height="958" viewBox="0 0 1920 958" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_397_11345)" filter="url(#filter0_n_397_11345)">
+<path d="M0 137.81L353.68 148.5L360.21 137.81L221.87 117.5L180.1 122.85L155.31 117.5L131.82 98.26L0 83.29V137.81Z" fill="#194E8E"/>
+<path d="M0 83.29L131.82 98.26L155.31 117.5L180.1 122.85L221.87 117.5L360.21 137.81L222.3 114.45L180.1 121.1L156.12 115.9L131.35 96.16L0 83.29Z" fill="#26619B"/>
+</g>
+<defs>
+<filter id="filter0_n_397_11345" x="0" y="-122" width="1920.14" height="1080" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.90909087657928467 0.90909087657928467" stitchTiles="stitch" numOctaves="3" result="noise" seed="1398" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(17, 17, 17, 0.15)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_397_11345">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<clipPath id="clip0_397_11345">
+<rect width="1920.14" height="1080" fill="white" transform="translate(0 -122)"/>
+</clipPath>
+</defs>
+</svg>
