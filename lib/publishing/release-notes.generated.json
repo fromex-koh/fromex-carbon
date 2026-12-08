@@ -1,6 +1,123 @@
 {
   "releases": [
     {
+      "version": "v0.1.5",
+      "releasedAt": "2026-12-08",
+      "changes": [
+        {
+          "type": "handoff",
+          "mode": "diff",
+          "title": "로그인 화면 개선",
+          "details": [
+            {
+              "label": "대상",
+              "value": "app/(site)/login/components/login-card.tsx\napp/(site)/login/page.tsx"
+            },
+            {
+              "label": "변경",
+              "value": "제목·안내 문구를 page.tsx 에서 LoginCard 안으로 옮김 — 탭에 따라 안내 문구가 바뀜 (DESCRIPTIONS)\n기업회원 탭: 안내 상자와 하단 회원가입 줄 제거, [ONE 플랫폼으로 로그인] 버튼 + 이동 안내 한 줄로 단순화\n기관회원 탭: 안내 문구·입력칸 placeholder 를 시안 문구로 맞추고, 제출 버튼 라벨을 [기관회원 로그인] 으로 변경, 회원가입 줄은 이 탭에서만 노출\n탭 전환 시 패널이 다시 그려지며 페이드 인 (key={tab}, 모션 감소 설정 시 생략)\n화면 루트에 data-hide-footer 를 달아 푸터 숨김, LoginBackground 배치"
+            },
+            {
+              "label": "주의",
+              "value": "코드 안 TODO 3곳은 미연동 — 기보 ONE 이동 URL, 기관회원 로그인 API, 아이디 저장"
+            },
+            {
+              "label": "결과",
+              "value": "유효성 검사 규칙과 모달 연결은 그대로"
+            },
+            {
+              "label": "커밋",
+              "value": "[변경사항 보기](https://github.com/fromex-koh/fromex-carbon/commit/d14db1537721bd2bba75889c6259ed5044afa69b)"
+            }
+          ]
+        },
+        {
+          "type": "handoff",
+          "mode": "diff",
+          "title": "푸터 숨김 규칙 추가",
+          "details": [
+            { "label": "대상", "value": "app/layout.tsx" },
+            {
+              "label": "변경",
+              "value": "main 에 group/shell, FooterBar 에 group-has-[[data-hide-footer]]/shell:hidden 추가"
+            },
+            {
+              "label": "결과",
+              "value": "페이지 루트에 data-hide-footer 를 단 화면에서만 푸터가 숨는다 (현재 /login 만 사용)\n다른 화면은 속성이 없어 영향 없음"
+            },
+            {
+              "label": "커밋",
+              "value": "[변경사항 보기](https://github.com/fromex-koh/fromex-carbon/commit/456fc80804c50723433459cb7334ed7bb895b510)"
+            }
+          ]
+        },
+        {
+          "type": "handoff",
+          "mode": "diff",
+          "title": "헤더 투명 처리 함수 추가",
+          "details": [
+            { "label": "대상", "value": "lib/utils.ts" },
+            {
+              "label": "변경",
+              "value": "SITE_HEADER · updateHeaderBackground · resetHeaderBackground 추가 (cn 은 그대로)\n운영 사이트(kibo.or.kr/carbon) 홈과 같은 동작 — 스크롤 200px 이하면 헤더 투명"
+            },
+            {
+              "label": "결과",
+              "value": "nav-bar.tsx 는 수정하지 않음, 사이트 상단 헤더만 대상이라 본문 header 에는 영향 없음"
+            },
+            {
+              "label": "커밋",
+              "value": "[변경사항 보기](https://github.com/fromex-koh/fromex-carbon/commit/d463f25f0eb8a2561340f544047dd15886785bc2)"
+            }
+          ]
+        },
+        {
+          "type": "handoff",
+          "mode": "diff",
+          "title": "로그인 모달 화면 하단 흰 여백 제거",
+          "details": [
+            {
+              "label": "대상",
+              "value": "app/(site)/login/find-account/page.tsx\napp/(site)/login/agency-signup-guide/page.tsx\napp/(site)/login/leader-supplement-notice/page.tsx"
+            },
+            {
+              "label": "변경",
+              "value": "빈 배경 div 에 flex-1 추가 — 남은 높이를 채워 푸터 위 흰 여백이 사라짐"
+            },
+            {
+              "label": "결과",
+              "value": "모달 확인용 퍼블리싱 화면에만 적용, 실제 서비스 화면 영향 없음 (모달 컴포넌트 무수정)"
+            },
+            {
+              "label": "커밋",
+              "value": "[변경사항 보기](https://github.com/fromex-koh/fromex-carbon/commit/69b3931b2eb0780e7431d355c5354973db89f996)"
+            }
+          ]
+        },
+        {
+          "type": "handoff",
+          "mode": "new",
+          "title": "로그인 배경",
+          "details": [
+            {
+              "label": "대상",
+              "value": "app/(site)/login/components/login-background.tsx\npublic/login/light/*.svg (10개)\npublic/login/dark/*.svg (10개)"
+            },
+            { "label": "화면", "value": "/login" },
+            {
+              "label": "주의",
+              "value": "이 배경을 넣은 화면에서는 상단 헤더가 투명해진다 (nav-bar.tsx 가 아니라 이 컴포넌트가 바꾼다)\n스크롤 200px 이하는 투명, 넘으면 원래 배경, 화면을 나가면 자동으로 원래대로 돌아온다\n배경을 감싸는 부모 div 에 relative 가 없으면 배경 위치가 틀어진다\n로그인 카드를 감싸는 div 에도 relative 가 없으면 배경이 카드를 덮는다"
+            },
+            {
+              "label": "커밋",
+              "value": "[변경사항 보기](https://github.com/fromex-koh/fromex-carbon/commit/cc465262cab27797a741aef94344f600262de882)"
+            },
+            { "label": "적용", "value": "신규 파일 추가" }
+          ]
+        }
+      ]
+    },
+    {
       "version": "v0.1.4",
       "releasedAt": "2026-11-20",
       "changes": [

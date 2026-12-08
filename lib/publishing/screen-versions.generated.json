@@ -1,370 +1,362 @@
 {
-  "version": "v0.1.4",
+  "version": "v0.1.5",
   "screens": [
     {
       "path": "/carbon-leader/application-1/application-form",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/application-form/address-search",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/document-submit",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/final-confirm",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/final-confirm/submit-confirm",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/result",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/result/application-download",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-1/result/result-certificate",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/application-form",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/application-form/address-search",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/document-submit",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/final-confirm",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/final-confirm/submit-confirm",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/result",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/result/application-download",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-2/result/result-certificate",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/application-form",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/application-form/address-search",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/document-submit",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/final-confirm",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/final-confirm/submit-confirm",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/inventory-emission",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/inventory-emission/detail-input",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/inventory-emission/item-select",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/inventory-emission/scope-guide",
-      "version": "v0.0.6",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/result",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/result/application-download",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/result/result-certificate",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/target-achievement",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/target-achievement/general-unmet",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/target-achievement/target-management",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/target-achievement/target-management-all-unmet",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application-3/target-achievement/target-management-unmet",
-      "version": "v0.1.0",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/final-done",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/first-done",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/initial",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/initial/not-eligible",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/middle-done",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/middle-review",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/application/self-check-done",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/company-info",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/company-info/industry-code-search",
-      "version": "v0.0.2",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/company-info/resume",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/evaluation-index",
-      "version": "v0.0.5",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/evaluation-index/certification-type",
-      "version": "v0.0.2",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/evaluation-index/emission-source-example",
-      "version": "v0.0.2",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/evaluation-index/mandatory-training",
-      "version": "v0.0.2",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/inventory-emission",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/inventory-emission/detail-input",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/inventory-emission/item-select",
-      "version": "v0.0.6",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/inventory-emission/scope-guide",
-      "version": "v0.0.6",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/reduction-potential",
-      "version": "v0.0.8",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/reduction-potential/change-confirm",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/reduction-potential/delete-confirm",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/reduction-target",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/reduction-target/fit",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/reduction-target/unfit",
-      "version": "v0.0.7",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/result",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/result/done",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/result/result-certificate",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/carbon-leader/self-check/result/unfit",
-      "version": "v0.1.1",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
-    { "path": "/home", "version": "v0.0.2", "isCurrent": false },
-    { "path": "/login", "version": "v0.1.4", "isCurrent": true },
+    { "path": "/home", "version": "v0.1.5", "isCurrent": true },
+    { "path": "/login", "version": "v0.1.5", "isCurrent": true },
     {
       "path": "/login/agency-signup-guide",
-      "version": "v0.1.2",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
-    { "path": "/login/find-account", "version": "v0.1.2", "isCurrent": false },
+    { "path": "/login/find-account", "version": "v0.1.5", "isCurrent": true },
     {
       "path": "/login/leader-supplement-notice",
-      "version": "v0.1.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
-    {
-      "path": "/my-page/profile-edit",
-      "version": "v0.0.4",
-      "isCurrent": false
-    },
+    { "path": "/my-page/profile-edit", "version": "v0.1.5", "isCurrent": true },
     {
       "path": "/my-page/profile-edit/address-search",
-      "version": "v0.0.3",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/my-page/profile-edit/cancel-confirm",
-      "version": "v0.0.4",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/my-page/profile-edit/company",
-      "version": "v0.0.4",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
     {
       "path": "/my-page/profile-edit/save-confirm",
-      "version": "v0.0.4",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
-    { "path": "/my-page/status", "version": "v0.1.1", "isCurrent": false },
+    { "path": "/my-page/status", "version": "v0.1.5", "isCurrent": true },
     {
       "path": "/my-page/status/delete-confirm",
-      "version": "v0.0.4",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
-    {
-      "path": "/my-page/status/empty",
-      "version": "v0.1.1",
-      "isCurrent": false
-    },
+    { "path": "/my-page/status/empty", "version": "v0.1.5", "isCurrent": true },
     {
       "path": "/my-page/status/supplement-request",
-      "version": "v0.0.4",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     },
-    { "path": "/my-page/sub-account", "version": "v0.0.4", "isCurrent": false },
+    { "path": "/my-page/sub-account", "version": "v0.1.5", "isCurrent": true },
     {
       "path": "/my-page/sub-account/register",
-      "version": "v0.0.4",
-      "isCurrent": false
+      "version": "v0.1.5",
+      "isCurrent": true
     }
   ]
 }
