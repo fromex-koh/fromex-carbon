@@ -35,7 +35,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
       <body className={pretendard.className}>
         {/* 본문이 짧은 화면에서 푸터 아래 빈 공간이 보이지 않도록
             껍데기를 뷰포트 높이만큼 세우고 푸터를 아래로 민다. */}
-        <main className="flex min-h-dvh flex-col">
+        <main className="group/shell flex min-h-dvh flex-col">
           {/* <AuthProvider> */}
           <RybbitProvider />
           <ThemeProvider
@@ -50,7 +50,8 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
               </Suspense>
               {children}
               <Toaster />
-              <FooterBar className="mt-auto" />
+              {/* 페이지 루트에 data-hide-footer 를 달면 그 화면에서만 푸터를 숨긴다 (예: 로그인) */}
+              <FooterBar className="mt-auto group-has-[[data-hide-footer]]/shell:hidden" />
             </QueryProvider>
           </ThemeProvider>
           {/* </AuthProvider> */}
