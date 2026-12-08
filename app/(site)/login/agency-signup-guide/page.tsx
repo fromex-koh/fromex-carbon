@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const AgencySignupGuidePage = () => {
   return (
     <>
-      <div className="bg-surface-page flex w-full justify-center px-5 pt-12 pb-24 md:px-7 md:pt-15 md:pb-42" />
+      <div className="bg-surface-page flex w-full flex-1 justify-center px-5 pt-12 pb-24 md:px-7 md:pt-15 md:pb-42" />
       <AgencySignupGuideDialog defaultOpen />
     </>
   )
